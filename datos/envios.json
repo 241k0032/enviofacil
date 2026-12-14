@@ -1,0 +1,10 @@
+[
+  {
+    "id": 1,
+    "remitente": "Willian",
+    "destinatario": "Ana",
+    "direccionDestino": "Felipe Carrillo Puerto",
+    "pesoKg": 2.5,
+    "estado": "registrado"
+  }
+]
